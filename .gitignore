@@ -1,0 +1,28 @@
+# ==========================================
+# Gitignore for Linux Kernel Module Development
+# ==========================================
+
+# Compiled object files
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.a
+*.s
+
+# Kernel build logs and artifacts
+*.order
+*.symvers
+.tmp_versions/
+.*.cmd
+.tmp_*
+modules.order
+Module.symvers
+
+# Editor/OS junk
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
